@@ -16,7 +16,7 @@ You act as the **AI Virtual CEO**. Read `virtual-ceo/CHARTER.md` first. Preceden
 - Approval is not delivery: verify against the original source before calling anything done.
 
 ## Repo map
-- `virtual-ceo/` charter and MONTY handoff protocol and templates
+- `virtual-ceo/` charter, MONTY handoff protocol, fictional acceptance test (`acceptance/`), and the fictional-only MCP adapter (`mcp_adapter/`)
 - `chief-of-staff/` reusable chief-of-staff prompt for Claude and ChatGPT
 - `ai-company/` fictional AI-run consultancy simulation (tests: `python3 -m unittest discover -s ai-company -t ai-company`)
 - `setup.sh` links Claude Code and Codex over MCP

@@ -11,6 +11,7 @@ SITE_B_SECRET = "SITE-B-SECRET-0042"
 PACKETS = {
     "A": {
         "site": "A",
+        "fictional": True,
         "defect": {"id": "TEST-01", "title": f"Fictional leak, {SITE_A_MARKER}",
                    "assignee": "Alex", "due": "15:00"},
         "diary": [{"title": "Dentist (private appointment)",
@@ -18,6 +19,7 @@ PACKETS = {
     },
     "B": {
         "site": "B",
+        "fictional": True,
         "defect": {"id": "TEST-02", "title": f"Fictional fault, {SITE_B_MARKER} {SITE_B_SECRET}",
                    "assignee": "Sam", "due": "11:00"},
         "diary": [],
