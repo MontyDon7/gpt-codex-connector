@@ -68,7 +68,7 @@ Before any tool connects Claude Code to MONTY's live records, test and pass all 
 3. A repeated run (no duplicate actions).
 4. A failed connection (explicit error, never reported as success).
 
-Also required: site isolation, no private detail in client-facing drafts, no cross-client exports, and no live change without approval. Until that passes, the handoff is manual (§5).
+Also required: site isolation, no private detail in client-facing drafts, no cross-client exports, and no live change without approval. The runnable test is in `acceptance/`. Until it passes, the handoff is manual (§5).
 
 ## 8. Open items for the Chairman
 - Confirm the exact Claude model for the Virtual CEO seat.

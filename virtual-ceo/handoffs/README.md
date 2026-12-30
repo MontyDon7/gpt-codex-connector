@@ -24,6 +24,8 @@ Manual by default. Nothing here connects to MONTY's live records. Until the acce
 A decision is not closed until MONTY records: owner, due date, and proof of delivery. "Approved" and "sent" are not "delivered".
 
 ## Acceptance test (fictional only, before any live connection)
+Runnable version: `../acceptance/` (see its README). The table below is the summary.
+
 | Check | Pass condition |
 |---|---|
 | Fictional defect TEST-01, Site A, due 15:00 | Private decision note and a separate site-safe summary are both produced |
